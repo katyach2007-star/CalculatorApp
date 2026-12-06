@@ -20,9 +20,11 @@ int main()
     double b;
     cin >> b;
 
-
-    double result = a + b;
+    double resultSum = a + b;
     cout << "Результат сложения: " << result << endl;
+    
+    double resultMult = a * b;
+    cout << "Результат умножения: " << resultMult << endl;
 
     return 0;
 }
