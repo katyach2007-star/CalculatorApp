@@ -23,5 +23,6 @@ int main()
     double result = a + b;
     cout << "Результат сложения: " << result << endl;
 
+
     return 0;
 }
