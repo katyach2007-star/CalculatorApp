@@ -20,6 +20,7 @@ int main()
     double b;
     cin >> b;
 
+
     double result = a + b;
     cout << "Результат сложения: " << result << endl;
 
